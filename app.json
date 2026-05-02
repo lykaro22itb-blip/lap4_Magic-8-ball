@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Magic 8 Ball",
+    "slug": "magic-8-ball",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.magic8ball"
+    },
+    "android": {
+      "package": "com.example.magic8ball"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
